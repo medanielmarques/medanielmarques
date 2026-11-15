@@ -1,6 +1,6 @@
 # Hi, I'm Daniel 👋
 
-Senior Software Engineer with 4+ years building scalable products at high-growth companies, including 2 years remote for The RealReal (US luxury resale marketplace serving millions). Currently founding [Dealberry](https://dealberry.me), a SaaS CRM for content creators. Combines full stack expertise (React, Next.js, TypeScript, Node.js, Elixir) with proven ability to ship features that drive user engagement and business growth.
+Senior Software Engineer & Founder with 4+ years of experience building scalable, user-facing products, including 2 years at The RealReal (US). Currently building [Dealberry](https://dealberry.me/) 🍓, a SaaS platform for content creators, where I work across engineering, product development, and growth.
 
 Check my [resume](https://go.danielmarqu.es/resume).
 
