@@ -2,7 +2,7 @@
 
 Senior Software Engineer with 5+ years building web products in React, Next.js, TypeScript and Node.js, including 2 years at The RealReal, a US luxury resale marketplace.
 
-I'm currently building [Dealberry](https://dealberry.me/) 🍓, a deal workspace where content creators run every brand deal, from first DM to paid invoice. I build it solo, end to end: product, engineering and growth.
+I'm building [Dealberry](https://dealberry.me/) 🍓, a deal workspace where content creators run every brand deal, from first DM to paid invoice. I build it solo, end to end: product, engineering and growth.
 
 [Resume](https://go.danielmarqu.es/resume) · [Website](https://danielmarqu.es) · [LinkedIn](https://linkedin.com/in/daniel-me)
 
